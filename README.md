@@ -1543,6 +1543,6 @@ If this guide saved you a search, a star helps other people find it. Fork it to 
 [![Star this repo](https://img.shields.io/badge/Star%20this%20repo-%E2%AD%90-yellow?style=for-the-badge&logo=github)](https://github.com/BhawaniSingh029/git-commands-common-to-advanced)
 [![Fork this repo](https://img.shields.io/badge/Fork%20this%20repo-blue?style=for-the-badge&logo=github)](https://github.com/BhawaniSingh029/git-commands-common-to-advanced/fork)
 
-Found a mistake or a missing command? [Open an issue](https://github.com/BhawaniSingh029/git-commands-common-to-advanced/issues) or send a pull request.
+Found a mistake or a missing command? [Open an issue](https://github.com/BhawaniSingh029/git-commands-common-to-advanced/issues) or send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for how. Released under the [MIT License](LICENSE).
 
 </div>
